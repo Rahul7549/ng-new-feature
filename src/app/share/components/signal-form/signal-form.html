@@ -1,0 +1,58 @@
+<div class="form-wrapper">
+
+  <form (submit)="submitForm($event)" class="modern-form">
+
+    <h2 class="form-title">Signal Signal Form</h2>
+
+    <div class="form-group">
+      <label>Name</label>
+      <input type="text" placeholder="Enter name" [formField]="f.name">
+
+      @if (f.name().invalid() && f.name().touched()) {
+        <div class="error-box">
+          @for (error of f.name().errors(); track $index) {
+            <div class="error-text">
+              {{error.message}}
+            </div>
+          }
+        </div>
+      }
+    </div>
+
+
+    <div class="form-group">
+      <label>Password</label>
+      <input type="text" placeholder="Enter password" [formField]="f.password">
+
+      @if (f.password().invalid() && f.password().touched()) {
+        <div class="error-box">
+          @for (error of f.password().errors(); track $index) {
+            <div class="error-text">
+              {{error.message}}
+            </div>
+          }
+        </div>
+      }
+    </div>
+
+
+    <div class="form-group">
+      <label>Confirm Password</label>
+      <input type="text" placeholder="Confirm password" [formField]="f.conformPassword">
+
+      @if (f.conformPassword().invalid() && f.conformPassword().touched()) {
+        <div class="error-box">
+          @for (error of f.conformPassword().errors(); track $index) {
+            <div class="error-text">
+              {{error.message}}
+            </div>
+          }
+        </div>
+      }
+    </div>
+
+    <button type="submit" class="submit-btn">Submit</button>
+
+  </form>
+
+</div>

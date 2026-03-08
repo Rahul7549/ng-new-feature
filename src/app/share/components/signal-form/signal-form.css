@@ -1,0 +1,82 @@
+/* Page background */
+.form-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 70px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Form card */
+.modern-form {
+  width: 360px;
+  padding: 30px;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.form-title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #1e293b;
+}
+
+/* Form groups */
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #334155;
+}
+
+/* Inputs */
+.form-group input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+/* Input focus */
+.form-group input:focus {
+  border-color: #3b82f6;
+  outline: none;
+  box-shadow: 0 0 4px rgba(59,130,246,0.4);
+}
+
+/* Error box */
+.error-box {
+  margin-top: 5px;
+}
+
+/* Error text */
+.error-text {
+  color: #ef4444;
+  font-size: 12px;
+}
+
+/* Submit button */
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background 0.25s ease;
+}
+
+/* Hover effect */
+.submit-btn:hover {
+  background: #1d4ed8;
+}
